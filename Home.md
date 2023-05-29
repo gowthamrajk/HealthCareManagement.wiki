@@ -1,4 +1,4 @@
-# _**Welcome to the HealthCareManagement Info Page!**_
+## _**Welcome to the HealthCareManagement Info Page!**_
 
 ### _**Admin Login :**_
 
