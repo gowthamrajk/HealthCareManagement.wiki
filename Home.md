@@ -1,6 +1,6 @@
-### _** Welcome to the HealthCareManagement Info Page!**_
+# _**Welcome to the HealthCareManagement Info Page!**_
 
-# _**Admin Login : **_
+### _**Admin Login :**_
 
 Use admin@gmail.com / admin123 as the credenrials for testing purpose.
 
